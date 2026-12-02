@@ -232,7 +232,6 @@ img {
     height: auto;
 }
 
-/* Used for Preston and Victoria's images */
 
 .author-image {
     width: 100%;
@@ -242,7 +241,6 @@ img {
     display: block;
 }
 
-/* Used if an image has not been uploaded yet */
 
 .image-placeholder {
     background-color: #dbe5e3;

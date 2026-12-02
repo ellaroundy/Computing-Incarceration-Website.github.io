@@ -29,3 +29,24 @@ To make a free live site, you can use GitHub Pages (note: the free version requi
 - Accessing Your Site: Now you have a live (empty) site! To reach it, you can go back to the ‘pages’ tab in the settings sidebar and click the ‘visit site’ link. As long as the website name is the same, you can share that link or keep it open in a browser tab, and it’ll always work.
     - Note: GitHub notes that it can sometimes take up to 10 minutes for the changes you make to your site to actually show up when you         check it online. In my experience, I often need to wait at least 30 seconds to 2 minutes for smaller changes, like a couple paragraphs of     writing. 
 
+Starting the actual HTML code.
+
+I have worked with HTML and CSS before, but not within the past few years. A lot of the time before writing the code was spent refreshing myself on HTML. I used a few different websites that helped me remember the different HTML commands and what code I needed to complete the website. 
+The websites I used to help with the HTML code were: 
+- https://www.w3schools.com/html/html_paragraphs.asp 
+- https://www.codecademy.com/article/glossary-html#heading-body 
+- https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/footer 
+Some of the websites I used to help me understand and work with the CSS portion of the website were:
+- https://www.w3schools.com/cssref/index.php 
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
+
+Once I was confident enough to start the code, Ella and I sat down and talked about how we wanted to layout the website. This seemed like the hardest part, we were not sure how to layout all the material and present what we wanted to. This is an important part because once you start coding the website, it is difficult, for me at least, to go back and change the structure of the original code. I wanted to have a basic idea of how everything was going to be laid out before I started coding. 
+We originally considered having several different pages for authors, resources, and our person writing, but we eventually decided to simplify the website into three main pages:
+- Index.html: which is our homepage
+- Authors.html: which is their information page about both authors, their resources, quotes, our person writing and our conclusions
+- Bibliography.html: which includes our citations, external links, and image citations.
+Once we completed the HTML files, we wanted to make the website more visually appealing. At this point, the HTML contained the entire structure, all of the content about the authors and ourselves, but it still needed color, spacing, fonts and other visual elements. 
+I uploaded my HTML files that contained the code, and I asked ChatGPT to create a CSS code file to add visual details to our website. With the files that I uploaded my specific prompt was:
+“I am making a website, using these files I upload of my HTML code, help me create a CSS code file that adds visual features to my website.” 
+Using the file that AI gave me, I created a new CSS file within my doc and copied the code given to me by AI. The code was very dense, but I looked through it and made any final changes and corrections I deemed necessary. I wanted to use one CSS file for the entire website instead of styling each HTML page individually, which is why I chose to do the main HTML code pages first. I connected the style.css file to each of the HTML pages using this line of code: <link rel=”stylesheet” href=”style.css”> which allowed our original code to be connected to the CSS code AI had given to us in order to add visual pieces to the website. 
+

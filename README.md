@@ -2,9 +2,9 @@
 
 Note: No Generative AI was used in the coding or other production of this project.
 
-Ella Roundy and Emily Campos
-Computing and Incarceration
-December 2nd, 2026 
+<Ella Roundy and Emily Campos>
+<Computing and Incarceration>
+<December 2nd, 2026>
 
 
 This is our README file, a classic document that computer scientists often include alongside their code as a plain text way to summarize their coding work. Notice the short header at the top of our document, this is a classic way to provide key details of your work that someone might otherwise have to search for. Unlike the html files you'll write, nothing fancy is necessary here. Just type directly into the file (if editing on GitHub directly) like you would write an email. 

@@ -1,6 +1,5 @@
 # Computing-Incarceration-Website.github.io
 
-Note: No Generative AI was used in the coding or other production of this project.
 
 Ella Roundy and Emily Campos\
 Computing and Incarceration\

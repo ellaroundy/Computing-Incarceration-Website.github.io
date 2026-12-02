@@ -7,6 +7,8 @@ Computing and Incarceration\
 December 2nd, 2026
 
 
+
+
 This is our README file, a classic document that computer scientists often include alongside their code as a plain text way to summarize their coding work. Notice the short header at the top of our document, this is a classic way to provide key details of your work that someone might otherwise have to search for. Unlike the html files you'll write, nothing fancy is necessary here. Just type directly into the file (if editing on GitHub directly) like you would write an email. 
 
 As you might have noticed if you explored Preston Thorpe's work on our website, he has a really extensive GitHub with many projects. The README files in each repository are the easiest way to get a description of the coding work, so looking out for these is a good first step when you're exploring public code.
